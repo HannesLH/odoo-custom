@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_root" name="Email Management"/>
+    <menuitem id="menu_email" name="Emails" parent="menu_root" action="email_action"/>
+</odoo>
