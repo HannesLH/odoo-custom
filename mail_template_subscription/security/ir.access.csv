@@ -1,0 +1,3 @@
+id,name,model_id,group_id/id,operation,domain
+access_mail_template_subscription_user,Users manage their own template subscriptions,mail.template.subscription,base.group_user,ru,"[('user_id', '=', user.id)]"
+access_mail_template_subscription_system,Admins manage all template subscriptions,mail.template.subscription,base.group_system,ru,

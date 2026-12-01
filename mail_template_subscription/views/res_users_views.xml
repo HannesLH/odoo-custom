@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Admin view: Settings > Users > (user) -->
+    <record id="res_users_view_form" model="ir.ui.view">
+        <field name="name">res.users.view.form.inherit.mail.template.subscription</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_view_optout_templates" type="object"
+                        class="oe_stat_button" icon="notifications_off"
+                        invisible="share">
+                    <field name="optout_template_count" widget="statinfo" string="Unsubscribed"/>
+                </button>
+            </xpath>
+            <xpath expr="//page[@name='access_rights']" position="after">
+                <page name="mail_template_subscriptions" string="Notifications" invisible="share or not id">
+                    <field name="mail_template_subscription_ids" nolabel="1">
+                        <list create="false" delete="false" editable="bottom">
+                            <field name="template_id" readonly="1"/>
+                            <field name="template_model_id" readonly="1" optional="show"/>
+                            <field name="is_subscribed" widget="boolean_toggle"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- User view: avatar menu > My Preferences -->
+    <record id="res_users_view_form_preferences" model="ir.ui.view">
+        <field name="name">res.users.preferences.form.inherit.mail.template.subscription</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form_simple_modif"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='preferences_page']" position="after">
+                <page name="mail_template_subscriptions" string="Notifications" groups="base.group_user">
+                    <field name="mail_template_subscription_ids" nolabel="1">
+                        <list create="false" delete="false" editable="bottom">
+                            <field name="template_id" readonly="1"/>
+                            <field name="is_subscribed" widget="boolean_toggle"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- noupdate: an admin may adapt the template, module updates must not overwrite it -->
+    <data noupdate="1">
+        <record id="mail_template_contact_update" model="mail.template">
+            <field name="name">Contact: Update Notification</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="subject">Update on {{ object.name }}</field>
+            <field name="description">Example of a user-subscribable notification, sent to the followers of a contact.</field>
+            <field name="is_user_subscribable" eval="True"/>
+            <field name="body_html" type="html">
+<div>
+    <p>Hello,</p>
+    <p>there is an update on the contact <strong t-out="object.name or ''"/>.</p>
+    <p>You can unsubscribe from this notification in your preferences (tab "Notifications").</p>
+</div>
+            </field>
+        </record>
+    </data>
+</odoo>

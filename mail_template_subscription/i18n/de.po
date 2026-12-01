@@ -1,0 +1,201 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * mail_template_subscription
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 18:08+0000\n"
+"PO-Revision-Date: 2026-12-01 18:08+0000\n"
+"Last-Translator: \n"
+"Language: de\n"
+"Language-Team: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#. module: mail_template_subscription
+msgid ""
+"\n"
+"Administrators flag mail templates as \"user subscribable\". Users can then"
+"\n"
+"opt out of each flagged template from their user profile. Opted-out users\n"
+"are filtered from all template-based sending paths, including follower\n"
+"notifications. Every change is logged in the user's chatter.\n"
+msgstr ""
+"\n"
+"Administratoren markieren E-Mail-Vorlagen als „benutzer-abonnierbar“. "
+"Benutzer\n"
+"können sich anschließend in ihrem Benutzerprofil von jeder markierten "
+"Vorlage\n"
+"abmelden. Abgemeldete Benutzer werden aus allen vorlagenbasierten "
+"Versandwegen\n"
+"herausgefiltert, auch aus Follower-Benachrichtigungen. Jede Änderung wird "
+"im\n"
+"Chatter des Benutzers protokolliert.\n"
+
+#. module: mail_template_subscription
+msgid ""
+"<div>\n"
+"    <p>Hello,</p>\n"
+"    <p>there is an update on the contact <strong t-out=\"object.name or "
+"''\"></strong>.</p>\n"
+"    <p>You can unsubscribe from this notification in your preferences (tab "
+"\"Notifications\").</p>\n"
+"</div>\n"
+"            "
+msgstr ""
+"<div>\n"
+"    <p>Hallo,</p>\n"
+"    <p>es gibt ein Update zum Kontakt <strong t-out=\"object.name or "
+"''\"></strong>.</p>\n"
+"    <p>Sie können diese Benachrichtigung in Ihren Einstellungen abbestellen"
+" (Reiter „Benachrichtigungen“).</p>\n"
+"</div>\n"
+"            "
+
+#. module: mail_template_subscription
+msgid "Applies to"
+msgstr "Gilt für"
+
+#. module: mail_template_subscription
+msgid "Contact: Update Notification"
+msgstr "Kontakt: Update-Benachrichtigung"
+
+#. module: mail_template_subscription
+msgid "Display Name"
+msgstr "Anzeigename"
+
+#. module: mail_template_subscription
+msgid "Email Subscriptions"
+msgstr "E-Mail-Abonnements"
+
+#. module: mail_template_subscription
+msgid "Email Template"
+msgstr "E-Mail-Vorlage"
+
+#. module: mail_template_subscription
+msgid "Email Thread"
+msgstr "E-Mail-Thread"
+
+#. module: mail_template_subscription
+msgid "Email composition wizard"
+msgstr "Assistent zum Verfassen von E-Mails"
+
+#. module: mail_template_subscription
+msgid ""
+"Example of a user-subscribable notification, sent to the followers of a "
+"contact."
+msgstr ""
+"Beispiel für eine benutzer-abonnierbare Benachrichtigung an die Follower "
+"eines Kontakts."
+
+#. module: mail_template_subscription
+msgid "ID"
+msgstr "ID"
+
+#. module: mail_template_subscription
+msgid ""
+"If enabled, internal users can opt out of this template from their user "
+"profile. Opted-out users will not receive emails or follower notifications "
+"generated from this template."
+msgstr ""
+"Wenn aktiviert, können sich interne Benutzer in ihrem Benutzerprofil von "
+"dieser Vorlage abmelden. Abgemeldete Benutzer erhalten weder E-Mails noch "
+"Follower-Benachrichtigungen aus dieser Vorlage."
+
+#. module: mail_template_subscription
+msgid "Let users opt out of selected automated email templates"
+msgstr "Benutzer können sich von ausgewählten automatischen E-Mail-Vorlagen abmelden"
+
+#. module: mail_template_subscription
+msgid "Mail Template Subscription"
+msgstr "E-Mail-Vorlagen-Abonnement"
+
+#. module: mail_template_subscription
+msgid "Mail Template Subscriptions"
+msgstr "E-Mail-Vorlagen-Abonnements"
+
+#. module: mail_template_subscription
+msgid "Notifications"
+msgstr "Benachrichtigungen"
+
+#. module: mail_template_subscription
+msgid "Opted-out Templates"
+msgstr "Abgemeldete Vorlagen"
+
+#. module: mail_template_subscription
+msgid "Opted-out Users"
+msgstr "Abgemeldete Benutzer"
+
+#. module: mail_template_subscription
+msgid "Subscribe"
+msgstr "Abonnieren"
+
+#. module: mail_template_subscription
+msgid "Subscribed"
+msgstr "Abonniert"
+
+#. module: mail_template_subscription
+#. odoo-python
+#, python-format
+msgid "Subscribed to email template \"%(template)s\""
+msgstr "E-Mail-Vorlage „%(template)s“ abonniert"
+
+#. module: mail_template_subscription
+#. odoo-python
+#, python-format
+msgid "Subscriptions: %(template)s"
+msgstr "Abonnements: %(template)s"
+
+#. module: mail_template_subscription
+#. odoo-python
+#, python-format
+msgid "Subscriptions: %(user)s"
+msgstr "Abonnements: %(user)s"
+
+#. module: mail_template_subscription
+msgid "Template Subscriptions"
+msgstr "Vorlagen-Abonnements"
+
+#. module: mail_template_subscription
+msgid "Unsubscribe"
+msgstr "Abmelden"
+
+#. module: mail_template_subscription
+msgid "Unsubscribed"
+msgstr "Abgemeldet"
+
+#. module: mail_template_subscription
+msgid "Unsubscribed Templates"
+msgstr "Abgemeldete Vorlagen"
+
+#. module: mail_template_subscription
+msgid "Unsubscribed Users"
+msgstr "Abgemeldete Benutzer"
+
+#. module: mail_template_subscription
+#. odoo-python
+#, python-format
+msgid "Unsubscribed from email template \"%(template)s\""
+msgstr "Von E-Mail-Vorlage „%(template)s“ abgemeldet"
+
+#. module: mail_template_subscription
+msgid "Update on {{ object.name }}"
+msgstr "Update zu {{ object.name }}"
+
+#. module: mail_template_subscription
+msgid "User"
+msgstr "Benutzer"
+
+#. module: mail_template_subscription
+msgid "User Subscribable"
+msgstr "Benutzer-abonnierbar"
+
+#. module: mail_template_subscription
+msgid "User Subscription Allowed"
+msgstr "Benutzer-Abonnement möglich"
+

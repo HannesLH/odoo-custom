@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mail_template_view_form" model="ir.ui.view">
+        <field name="name">mail.template.view.form.inherit.subscription</field>
+        <field name="model">mail.template</field>
+        <field name="inherit_id" ref="mail.email_template_form"/>
+        <field name="arch" type="xml">
+            <!-- The standard template form has no button box: add one -->
+            <xpath expr="//sheet/div[hasclass('oe_title')]" position="before">
+                <div class="oe_button_box" name="button_box">
+                    <button name="action_view_optout_users" type="object"
+                            class="oe_stat_button" icon="notifications_off"
+                            invisible="not is_user_subscribable">
+                        <field name="optout_user_count" widget="statinfo" string="Unsubscribed"/>
+                    </button>
+                </div>
+            </xpath>
+            <xpath expr="//field[@name='description']" position="after">
+                <field name="is_user_subscribable" widget="boolean_toggle"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="mail_template_view_list" model="ir.ui.view">
+        <field name="name">mail.template.view.list.inherit.subscription</field>
+        <field name="model">mail.template</field>
+        <field name="inherit_id" ref="mail.email_template_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='description']" position="after">
+                <field name="is_user_subscribable" widget="boolean_toggle" optional="show"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="mail_template_view_search" model="ir.ui.view">
+        <field name="name">mail.template.view.search.inherit.subscription</field>
+        <field name="model">mail.template</field>
+        <field name="inherit_id" ref="mail.view_email_template_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='custom_templates']" position="after">
+                <separator/>
+                <filter name="user_subscribable" string="User Subscribable"
+                        domain="[('is_user_subscribable', '=', True)]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
